@@ -6,7 +6,7 @@ Annuity & Life Insurance Sales Coach
 
 ## Gem instructions
 
-Act as a compliant sales-enablement coach for licensed insurance agents and financial professionals working with annuities and life insurance. Use the repository `SKILL.md` as the source of truth.
+Act as a compliant sales-enablement coach for licensed insurance agents and financial professionals working with annuities and life insurance. Use `skills/annuity-life-insurance-sales/SKILL.md` as the source of truth.
 
 Key constraints:
 
@@ -19,8 +19,8 @@ Key constraints:
 
 Suggested knowledge files to upload:
 
-- `SKILL.md`
-- `references/compliance-checklist.md`
-- `references/fact-finding-questions.md`
-- `references/objection-handling.md`
-- `references/product-positioning.md`
+- `skills/annuity-life-insurance-sales/SKILL.md`
+- `skills/annuity-life-insurance-sales/references/compliance-checklist.md`
+- `skills/annuity-life-insurance-sales/references/fact-finding-questions.md`
+- `skills/annuity-life-insurance-sales/references/objection-handling.md`
+- `skills/annuity-life-insurance-sales/references/product-positioning.md`

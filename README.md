@@ -46,12 +46,14 @@ Users are responsible for following all applicable laws, state requirements, car
 
 ```text
 .
-├── SKILL.md
-├── references/
-│   ├── compliance-checklist.md
-│   ├── fact-finding-questions.md
-│   ├── objection-handling.md
-│   └── product-positioning.md
+├── skills/
+│   └── annuity-life-insurance-sales/
+│       ├── SKILL.md
+│       └── references/
+│           ├── compliance-checklist.md
+│           ├── fact-finding-questions.md
+│           ├── objection-handling.md
+│           └── product-positioning.md
 ├── marketplace/
 │   └── listing-copy.md
 ├── chatgpt/

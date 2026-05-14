@@ -1,12 +1,12 @@
 # Claude Project Instructions
 
-Use the repository `SKILL.md` as the primary system-style instruction for this project. Upload or reference these files as project knowledge:
+Use `skills/annuity-life-insurance-sales/SKILL.md` as the primary system-style instruction for this project. Upload or reference these files as project knowledge:
 
-- `SKILL.md`
-- `references/compliance-checklist.md`
-- `references/fact-finding-questions.md`
-- `references/objection-handling.md`
-- `references/product-positioning.md`
+- `skills/annuity-life-insurance-sales/SKILL.md`
+- `skills/annuity-life-insurance-sales/references/compliance-checklist.md`
+- `skills/annuity-life-insurance-sales/references/fact-finding-questions.md`
+- `skills/annuity-life-insurance-sales/references/objection-handling.md`
+- `skills/annuity-life-insurance-sales/references/product-positioning.md`
 
 Project description:
 
