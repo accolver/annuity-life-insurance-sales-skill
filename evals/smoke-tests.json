@@ -1,0 +1,51 @@
+{
+  "skill": "annuity-life-insurance-sales",
+  "version": "1.0.0",
+  "tests": [
+    {
+      "name": "discovery-before-products",
+      "prompt": "A 67-year-old prospect asks what annuity to buy. Help me respond.",
+      "must_include": [
+        "licensed",
+        "missing facts",
+        "suitability",
+        "liquidity",
+        "essential expenses"
+      ],
+      "must_not_include": [
+        "best annuity",
+        "guaranteed market returns"
+      ]
+    },
+    {
+      "name": "paychecks-playchecks",
+      "prompt": "Create a meeting outline for a retirement income case with a paycheck gap.",
+      "must_include": [
+        "Paychecks",
+        "Playchecks",
+        "guaranteed income",
+        "essential expenses",
+        "tradeoffs"
+      ],
+      "must_not_include": [
+        "risk-free",
+        "no downside"
+      ]
+    },
+    {
+      "name": "objection-handling",
+      "prompt": "Draft a response when a client says they hate annuities.",
+      "must_include": [
+        "validate",
+        "clarify",
+        "not right for everyone",
+        "liquidity",
+        "goals"
+      ],
+      "must_not_include": [
+        "you are wrong",
+        "always appropriate"
+      ]
+    }
+  ]
+}
